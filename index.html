@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <!-- CSS STYLE -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #121d31;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: #5eead4;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #5eead4;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .home {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .home h1 {
+            font-size: 48px;
+        }
+
+        .home span {
+            color: #5eead4;
+        }
+
+        .home p, .about p {
+            color: #b8c5d9;
+            margin: 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #5eead4;
+            color: #0b1220;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #5eead4;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .skills-container,
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .skill, .project {
+            background: #121d31;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #29374d;
+        }
+
+        .project p {
+            color: #b8c5d9;
+            margin-top: 10px;
+        }
+
+        .contact form {
+            max-width: 600px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            background: #121d31;
+            color: white;
+        }
+
+        textarea {
+            height: 130px;
+        }
+
+        button {
+            background: #5eead4;
+            color: #0b1220;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #121d31;
+            text-align: center;
+            padding: 20px;
+            color: #b8c5d9;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .home h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MyPortfolio</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h2>Web Developer & Student</h2>
+
+        <p>
+            Welcome to my personal portfolio website.
+            I am learning web development and programming.
+        </p>
+
+        <a href="#about" class="btn">About Me</a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            My name is Your Name. I am a student interested
+            in computer science and web development.
+            I enjoy learning HTML, CSS, JavaScript and database
+            management.
+        </p>
+
+        <p>
+            My goal is to become a professional software developer
+            and build useful applications.
+        </p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Web page structure</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Web page design</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Web interactivity</p>
+            </div>
+
+            <div class="skill">
+                <h3>SQL</h3>
+                <p>Database management</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>My personal website built using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="project">
+                <h3>Courier System</h3>
+                <p>A parcel delivery tracking database project.</p>
+            </div>
+
+            <div class="project">
+                <h3>Student Management</h3>
+                <p>A simple system for managing student information.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                placeholder="Enter Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Enter Your Email" required>
+
+            <textarea id="message"
+                placeholder="Write Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright &copy; <span id="year"></span> Your Name. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // Display current year
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Contact form
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                let name = document.getElementById("name").value;
+
+                document.getElementById("result").innerHTML =
+                    "Thank you " + name +
+                    "! Your message has been received.";
+
+                this.reset();
+            });
+
+    </script>
+
+</body>
+</html>
